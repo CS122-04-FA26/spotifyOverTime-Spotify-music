@@ -421,7 +421,8 @@ def predict_audio():
 
 
 if __name__ == "__main__":
-    port = int(os.environ.get("PORT", 5000))
+    # 5000 is often taken by macOS AirPlay (Control Center), so default to 5050.
+    port = int(os.environ.get("PORT", 5050))
     get_model()
     get_catalog()
     print(f"\nSpotify Over Time running at http://127.0.0.1:{port}")

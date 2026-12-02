@@ -231,7 +231,7 @@
   </div>
 
 <script>
-  const API_BASE = window.location.protocol === 'file:' ? 'http://127.0.0.1:5000' : '';
+  const API_BASE = window.location.protocol === 'file:' ? 'http://127.0.0.1:5050' : '';
 
   const fileInput = document.getElementById('fileInput');
   const fileLabel = document.getElementById('fileLabel');
@@ -367,7 +367,7 @@
         renderResult(data);
       }
     } catch (err) {
-      showError('Could not connect to the Flask backend. Make sure `python src/app.py` is running on port 5000.');
+      showError('Could not connect to the Flask backend. Make sure `python src/app.py` is running on port 5050.');
     } finally {
       predictBtn.disabled = false;
       predictBtn.textContent = 'PREDICT ERA';

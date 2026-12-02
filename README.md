@@ -15,4 +15,4 @@ CS122 Group 8 Final Project — Predicting a song's musical time period (`<2000`
    ```bash
    python src/app.py
    ```
-   Then open `http://127.0.0.1:5000` in your browser to search songs or upload audio files.
+   Then open `http://127.0.0.1:5050` in your browser to search songs or upload audio files.
